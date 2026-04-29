@@ -160,28 +160,19 @@ El proyecto está organizado bajo una arquitectura que separa la estrategia de c
   │
   └── README.md                       # 📄 Resumen ejecutivo y métricas del proyecto
 ```
-## Cómo ejecutar el Sistema Bajo Prueba (SUT)
+##  Entorno de Pruebas (SUT)
 
-Si deseas levantar la aplicación localmente para ejecutar pruebas manuales o exploratorias:
+  Para facilitar la revisión de este caso de estudio, el sistema se encuentra desplegado y listo para pruebas exploratorias:
 
-1.  Navega a la carpeta del sistema:
-    ```bash
-    cd system-under-test
-    ```
-2.  Instala las dependencias:
-    ```bash
-    npm install
-    ```
-3.  Configura las variables de entorno (`.env`) para la base de datos PostgreSQL.
-4.  Inicia el servidor de desarrollo:
-    ```bash
-    npm run dev
-    ```
-5.  Abre [http://localhost:3000] en tu navegador.
+  ACCEDE AL DEMO EN VIVO [URL] (https://qa-portafolio-sap-mm.vercel.app/)
+
+  ⚠️ Nota: Este entorno es un laboratorio de vulnerabilidades. Ha sido desplegado con IA e intencionalmente se han conservado los fallos de seguridad (IDOR), lógica de negocio y errores de integridad detectados durante el ciclo de pruebas. El objetivo es permitir la validación de los hallazgos documentados en este portafolio.
 
 **Contacto**:
+Profesional en Ingeniería Informática enfocada en QA Engineer
 
-📩 [LinkedIn](tu-link) | 💻 [GitHub Portfolio](tu-link)
-Profesional en Ingeniería Informática enfocada en QA Engineer.
+📩 [LinkedIn] (https://www.linkedin.com/in/eileen-montero-qa) 
+💻 [GitHub] (https://github.com/Eileen0205/qa-portafolio-sap-mm)
+
 
 
