@@ -135,7 +135,8 @@ El criterio funcional y la estretegia de testing fueron definidos manualmente de
 ##  Estructura del Proyecto
 
 El proyecto está organizado bajo una arquitectura que separa la estrategia de calidad del producto desarrollado:
- 
+
+ ```
    qa-portafolio-sap-mm/
   ├── qa-documentacion/               # 🎯 Artefactos de QA y Estrategia
   │   ├── API/                        # Colecciones de Postman y documentación de Endpoints
@@ -158,7 +159,7 @@ El proyecto está organizado bajo una arquitectura que separa la estrategia de c
   │   └── public/                     # Assets estáticos y placeholders
   │
   └── README.md                       # 📄 Resumen ejecutivo y métricas del proyecto
-
+```
 ## Cómo ejecutar el Sistema Bajo Prueba (SUT)
 
 Si deseas levantar la aplicación localmente para ejecutar pruebas manuales o exploratorias:
