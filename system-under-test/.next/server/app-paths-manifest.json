@@ -1,0 +1,6 @@
+{
+  "/api/solicitudes/route": "app/api/solicitudes/route.js",
+  "/api/catalogos/route": "app/api/catalogos/route.js",
+  "/api/solicitudes/[id]/route": "app/api/solicitudes/[id]/route.js",
+  "/solicitudes/page": "app/solicitudes/page.js"
+}
